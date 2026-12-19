@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+
+# test and probe output
+probe-out/
+verify-out/
+
+# Blender: build outputs and downloaded CC0 sources (re-created by blender/tools)
+*.blend1
+blender/build/
+blender/assets/*
+!blender/assets/CREDITS-character.md
