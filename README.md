@@ -17,13 +17,19 @@ Controls (bottom left): **Replay**, **Pause / Resume**, **Sound** (synthesised w
 
 ## Deploy
 
-The site is static, so it runs on Cloudflare Pages (free; static requests are unlimited and the largest file, 17 MB, is under the 25 MB per-file limit). Log in once with `npx wrangler login`, then:
+Live at https://adarsh-waterfall.adarsh-waterfall.workers.dev
+
+The site is static, so it is served by Cloudflare as Workers static assets (the successor to Cloudflare Pages). `wrangler.jsonc` points it at the Vite build in `dist/`; no Worker code runs. On the free plan:
+- requests for static files are unlimited;
+- each file can be up to 25 MB (the largest here, `environment.glb`, is 17 MB).
+
+Log in once with `npx wrangler login`, then:
 
 ```
 npm run deploy
 ```
 
-This builds into `dist/` and uploads it to the `adarsh-waterfall` Pages project as a production deployment.
+This builds into `dist/` and uploads it as a new production version.
 
 ## Rebuild the 3D assets (optional)
 
