@@ -15,6 +15,16 @@ Open http://localhost:5173. The built assets are already in `public/`, so Blende
 
 Controls (bottom left): **Replay**, **Pause / Resume**, **Sound** (synthesised water and impact sounds, off by default) and **Cinematic** (slow camera drift). Moving the mouse adds subtle parallax.
 
+## Deploy
+
+The site is static, so it runs on Cloudflare Pages (free; static requests are unlimited and the largest file, 17 MB, is under the 25 MB per-file limit). Log in once with `npx wrangler login`, then:
+
+```
+npm run deploy
+```
+
+This builds into `dist/` and uploads it to the `adarsh-waterfall` Pages project as a production deployment.
+
 ## Rebuild the 3D assets (optional)
 
 You need Blender 5.3 (`winget install BlenderFoundation.Blender`). The character stage also needs the MPFB extension:
