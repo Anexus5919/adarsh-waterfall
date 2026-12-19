@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc -b --noEmit",
     "verify": "node tools/verify.mjs",
-    "deploy": "npm run build && npx wrangler pages deploy dist --project-name adarsh-waterfall --branch main",
+    "deploy": "npm run build && npx wrangler deploy",
     "blender": "powershell -ExecutionPolicy Bypass -File blender/tools/build_all.ps1"
   },
   "dependencies": {

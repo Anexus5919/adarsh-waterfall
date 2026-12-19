@@ -1,0 +1,8 @@
+{
+  // Static site on Cloudflare (Workers static assets): the Vite build in dist/ is served as-is, no Worker code runs
+  "name": "adarsh-waterfall",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist"
+  }
+}
