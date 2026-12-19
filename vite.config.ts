@@ -28,7 +28,14 @@ export default defineConfig({
   build: {
     chunkSizeWarningLimit: 1600,
     rollupOptions: {
-      output: { manualChunks: { three: ["three"], r3f: ["@react-three/fiber", "@react-three/drei"] } },
+      output: {
+        // Vite 8 bundles with Rolldown, which takes only the function form
+        manualChunks(id: string) {
+          if (id.includes("node_modules/three/")) return "three";
+          if (id.includes("node_modules/@react-three/")) return "r3f";
+          return undefined;
+        },
+      },
     },
   },
 });
